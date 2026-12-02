@@ -1,1 +1,2 @@
-### IDE del Proyecto ####
+# Comita_IDE
+IDE de fotografías
